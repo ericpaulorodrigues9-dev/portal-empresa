@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Acesso</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div class="login-form">
+            <img src="logo.png" alt="Logo da Empresa" class="logo">
+            
+            <h3>Informe seu Login</h3>
+
+            <form id="formularioLogin">
+                <label for="email">E-mail *</label>
+                <input type="text" id="email" name="email" value="seu.email@exemplo.com.br" required>
+
+                <label for="senha">Senha *</label>
+                <input type="password" id="senha" name="senha" required>
+
+                <a href="#" class="forgot-password">Esqueceu sua senha?</a>
+                
+                <div class="checkbox-container">
+                    <input type="checkbox" id="manterConectado">
+                    <label for="manterConectado">Manter-me conectado</label>
+                </div>
+                
+                <button type="submit" class="login-button">Login</button>
+                <p class="version">Versão 1.0</p>
+            </form>
+            <p id="mensagemErro" class="error-message">E-mail ou senha incorretos.</p>
+        </div>
+        
+        <div class="welcome-section">
+            <h2>Relatórios Personalizados</h2>
+            <h2>Supply</h2>
+        </div>
+
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    
+    <script>
+        const firebaseConfig = {
+          apiKey: "AIzaSyC16d-gxLt6dP8lRpWMfNxtC2oYDy_b8vQ",
+          authDomain: "portal-supply.firebaseapp.com",
+          projectId: "portal-supply",
+          storageBucket: "portal-supply.firebasestorage.app",
+          messagingSenderId: "566674031736",
+          appId: "1:566674031736:web:ae7769cde13bbd3b18998d",
+          measurementId: "G-TLRMV1G1X4"
+        };
+        
+        // Inicializa o Firebase e o serviço de autenticação
+        const app = firebase.initializeApp(firebaseConfig);
+        const auth = app.auth(); 
+    </script>
+    <script src="script.js"></script> 
+</body>
+</html>
